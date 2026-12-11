@@ -1,0 +1,7 @@
+
+student_id,name,favourite_subjects,interests,skills,preferred_stream
+101,Aarav,Mathematics;Computer Science,Technology;Problem Solving,Logical Thinking;Creativity,Science
+102,Diya,Biology;Chemistry,Healthcare;Biology,Communication;Empathy,Science
+103,Rohan,Accountancy;Business Studies,Finance;Business;Numbers,Analysis;Communication,Commerce
+104,Meera,Art;English,Creativity;Design,Creativity;Visual Communication,Arts
+105,Kabir,Mathematics;Economics,Finance;Problem Solving,Logical Thinking;Analysis,Commerce
